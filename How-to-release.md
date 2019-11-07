@@ -21,6 +21,7 @@ pravegaVersion=x.y.0
 
 4. Once the previous PR has been merged, we need to create a release branch and tagging it as follows:
 ```
+git pull
 git checkout -b rx.y
 git push origin rx.y
 git checkout rx.y
