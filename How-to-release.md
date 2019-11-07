@@ -15,6 +15,7 @@ git push origin branch-x.y
 
 3. Create a PR addressing the previous issue by updating the `gradle.properties` file as:
 ```
+pravegaCliVersion=x.y.0
 pravegaVersion=x.y.0
 ```
 
