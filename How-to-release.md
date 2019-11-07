@@ -1,6 +1,6 @@
 # Major Release
 
-Here we describe the steps to create a major release. Let's assume that the version we want to release is `x.y.0`.
+Here we describe the steps to create a major release. Note that most of these changes are focused on the Pravega CLI tool submodule, which is the one that is a Gradle project (the rest are just scripts). Let's assume that the version we want to release is `x.y.0`.
 
 1. Tag the current commit point of the `master` branch:
 ```
@@ -30,3 +30,11 @@ git push origin vx.y.0
 5. Create release candidate on GitHub. On the GitHub repository page, go to releases and create a new draft. Fill out the recently created tag `vx.y.0` and then fill the title and short release notes.
 
 6. Publish the release candidate from GitHub. Once this is all done, publish the release candidate by clicking on the button on the draft page.
+
+7. Create a new issue to update `master` branch to the artifacts for the new major version to come.
+
+8. Create a PR to address the previous issue. This PR should at least update `gradle.properties` of Pravega CLI as follows:
+```
+pravegaCliVersion=x.(y+1).0-SNAPSHOT
+pravegaVersion=0.7.0-abc-SNAPSHOT
+```
