@@ -9,7 +9,7 @@ git tag branch-x.y
 git push origin branch-x.y
 ```
 
-2. Create an issue to update `master` branch Pravega artifact to the release version. At the moment, the artifacts version in `gradle.properties` should be of the form `x.y.0-abc-SNAPSHOT`. This issue should describe the need to change the artifacts to its release form `x.y.0`.
+2. Create an issue to update `master` branch Pravega artifact to the release version for Pravega CLI. At the moment, the artifacts version in `gradle.properties` should be of the form `x.y.0-abc-SNAPSHOT`. This issue should describe the need to change the artifacts to its release form `x.y.0`.
 
 3. Create a PR addressing the previous issue by updating the `gradle.properties` file as:
 ```
@@ -31,7 +31,7 @@ git push origin vx.y.0
 
 6. Publish the release candidate from GitHub. Once this is all done, publish the release candidate by clicking on the button on the draft page.
 
-7. Create a new issue to update `master` branch to the artifacts for the new major version to come.
+7. Create a new issue to update `master` branch to the artifacts for the new major version to come in Pravega CLI.
 
 8. Create a PR to address the previous issue. This PR should at least update `gradle.properties` of Pravega CLI as follows:
 ```
