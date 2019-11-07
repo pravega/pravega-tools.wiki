@@ -18,5 +18,15 @@ git push origin branch-x.y
 pravegaVersion=x.y.0
 ```
 
+4. Once the previous PR has been merged, we need to create a release branch and tagging it as follows:
+```
+git checkout -b rx.y
+git push origin rx.y
+git checkout rx.y
+git tag vx.y.0
+git push origin vx.y.0
+```
 
+5. Create release candidate on GitHub. On the GitHub repository page, go to releases and create a new draft. Fill out the recently created tag `vx.y.0` and then fill the title and short release notes.
 
+6. Publish the release candidate from GitHub. Once this is all done, publish the release candidate by clicking on the button on the draft page.
