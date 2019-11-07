@@ -1,6 +1,4 @@
-# Preparing the branch
-
-## Major Release
+# Major Release
 
 Here we describe the steps to create a major release. Let's assume that the version we want to release is `x.y.0`.
 
